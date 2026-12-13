@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Biodata Kelompok 4</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: white;
+            color: black;
+            margin: 0;
+            padding: 20px;
+        }
+
+        header {
+            text-align: center;
+            padding: 20px;
+            border-bottom: 2px solid black;
+        }
+
+        header h1 {
+            margin-bottom: 5px;
+        }
+
+        main {
+            max-width: 900px;
+            margin: auto;
+        }
+
+        .intro {
+            border: 1px solid black;
+            padding: 15px;
+            margin: 20px 0;
+            background-color: #eeeeee;
+        }
+
+        .anggota {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 15px;
+        }
+
+        article {
+            display: flex;
+            border: 1px solid black;
+            padding: 12px;
+            gap: 12px;
+            background-color: #f5f5f5;
+        }
+
+        figure {
+            margin: 0;
+            width: 110px;
+            flex-shrink: 0;
+        }
+
+        figure img {
+            width: 100%;
+            height: 130px;
+            object-fit: cover;
+            border: 1px solid black;
+        }
+
+        .biodata {
+            flex: 1;
+        }
+
+        .biodata h3 {
+            margin-top: 5px;
+            border-bottom: 1px solid black;
+            padding-bottom: 5px;
+        }
+
+        .biodata p {
+            margin: 7px 0;
+            font-size: 13px;
+        }
+
+        aside {
+            text-align: center;
+            border: 1px solid black;
+            padding: 12px;
+            margin-top: 20px;
+        }
+
+        footer {
+            text-align: center;
+            border-top: 2px solid black;
+            margin-top: 25px;
+            padding: 15px;
+        }
+
+        @media (max-width: 600px) {
+            .anggota {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>Kelompok 4</h1>
+        <p>Desain UI/UX Pem Web</p>
+    </header>
+
+    <main>
+
+        <section class="intro">
+            <h2>Intro</h2>
+            <p>
+                Selamat datang di halaman biodata anggota
+                Kelompok 4 mata kuliah Desain UI/UX Pem Web.
+                Berikut merupakan informasi anggota kelompok kami.
+            </p>
+        </section>
+
+        <section class="anggota">
+
+            <article>
+                <figure>
+                    <img src="C:\Users\user\OneDrive\Dokumen\pratikumuiuxP03\pratikummandiri01\assets\img\pratikum img deli.jpeg" alt="Foto Anggota 1">
+                </figure>
+                <div class="biodata">
+                    <h3>Nama Anggota 1</h3>
+                    <p>Nama:Deli Permata Sari</p>
+                    <p>NIM:0110226096</p>
+                    <p>Asal:Bogor</p>
+                    <p>Email:deli.permata377@gmail.com</p>
+                    <p>Hobi:Membaca</p>
+                </div>
+            </article>
+
+            <article>
+                <figure>
+                    <img src="C:\Users\user\OneDrive\Dokumen\pratikumuiuxP03\pratikummandiri01\assets\img\pratikum img dhezan.jpeg" alt="Foto Anggota 2">
+                </figure>
+                <div class="biodata">
+                    <h3>Nama Anggota 2</h3>
+                    <p>Nama:Dhezan Shakti Alhajj</p>
+                    <p>NIM:0110226114</p>
+                    <p>Asal:Depok</p>
+                    <p>Email:zerefaldhezan@gmail.com</p>
+                    <p>Hobi:Olahraga</p>
+                </div>
+            </article>
+
+            <article>
+                <figure>
+                    <img src="C:\Users\user\OneDrive\Dokumen\pratikumuiuxP03\pratikummandiri01\assets\img\pratikum img dion.jpeg" alt="Foto Anggota 3">
+                </figure>
+                <div class="biodata">
+                    <h3>Nama Anggota 3</h3>
+                    <p>Nama:Dion Nugraha Muharamsyah</p>
+                    <p>NIM:0110226042</p>
+                    <p>Asal:Sukabumi</p>
+                    <p>Email:dionnugraham@gmail.com</p>
+                    <p>Hobi:Gaming</p>
+                </div>
+            </article>
+
+            <article>
+                <figure>
+                    <img src="C:\Users\user\OneDrive\Dokumen\pratikumuiuxP03\pratikummandiri01\assets\img\pratikum img fahhri.jpeg" alt="Foto Anggota 4">
+                </figure>
+                <div class="biodata">
+                    <h3>Nama Anggota 4</h3>
+                    <p>Nama:Fahri akbar fadillah</p>
+                    <p>NIM:0110225124</p>
+                    <p>Asal:Depok</p>
+                    <p>Email:fahriakbarfadillah@gmail.com</p>
+                    <p>Hobi:Game</p>
+                </div>
+            </article>
+
+        </section>
+
+        <aside>
+            <h3>Informasi Kelompok</h3>
+            <p>Mata Kuliah: Desain UI/UX Pem Web</p>
+            <p>Praktikum 1: Dasar-Dasar HTML</p>
+        </aside>
+
+    </main>
+
+    <footer>
+        <p>Kelompok 4c | STT Terpadu Nurul Fikri</p>
+    </footer>
+
+</body>
+</html>
